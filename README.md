@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dengex-mark-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dengex-mark-light.svg">
-  <img alt="dengeX" src="assets/dengex-mark-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dengex-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dengex-light.svg">
+  <img alt="dengeX" src="assets/dengex-dark.svg" width="100%">
 </picture>
 
 <p align="center">

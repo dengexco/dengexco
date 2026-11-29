@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f16"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.6"><stop offset="0" stop-color="#0a8dfc" stop-opacity="0.26"/><stop offset="1" stop-color="#0a8dfc" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dmark" gradientUnits="userSpaceOnUse" x1="0" y1="63" x2="87" y2="0"><stop offset="0" stop-color="#2a4a85"/><stop offset="1" stop-color="#5583cf"/></linearGradient>
+    <linearGradient id="xmark" gradientUnits="userSpaceOnUse" x1="128" y1="0" x2="104" y2="63"><stop offset="0" stop-color="#00bcfa"/><stop offset="0.5" stop-color="#007cfd"/><stop offset="1" stop-color="#0070fa"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.8"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff0a"/></pattern>
+    <clipPath id="r"><rect width="1200" height="260" rx="20"/></clipPath>
+    <clipPath id="xclip"><path d="M117 0.5H132L101 32L132 63.5H117L85.5 32Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#glow)" opacity=".8"><animate attributeName="opacity" values=".65;1;.65" dur="6s" repeatCount="indefinite"/></rect>
+  </g>
+  <g transform="translate(223 72) scale(1.9)">
+    <g fill="url(#dmark)" opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><animateTransform attributeName="transform" type="translate" from="-16 0" to="0 0" dur=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
+      <path d="M2 0.5H59.5L87 24L79.5 31L72 24.5L55 10.5H12Z"/>
+      <path d="M0 14L11 24.5V53H48L63 38H79L54 63.5H3Q0 63.5 0 60.5Z"/>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin=".3s" dur=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><animateTransform attributeName="transform" type="translate" from="16 0" to="0 0" begin=".3s" dur=".9s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/>
+      <path fill="url(#xmark)" d="M117 0.5H132L101 32L132 63.5H117L85.5 32Z"/>
+      <g clip-path="url(#xclip)"><g><animateTransform attributeName="transform" type="translate" values="-60 0;160 0;160 0" keyTimes="0;.4;1" dur="5s" begin="3s" repeatCount="indefinite"/><rect x="40" y="-5" width="26" height="75" fill="url(#shine)" opacity="0.5" transform="skewX(-25) translate(-200 0)"><set attributeName="transform" to="skewX(-25)" begin="3s" fill="freeze"/></rect></g></g>
+    </g>
+    <g fill="none" stroke="#f1f5f9" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round">
+      <path pathLength="1" d="M154.5 28.5V40H174.5L181.5 31.5L174.5 22.8H155.5" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="0.90s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .6 .3 1"/></path>
+      <path pathLength="1" d="M214.5 22.8H198Q193.5 22.8 193.5 27.3V35.5Q193.5 40 198 40H214.5M193.5 31.3H214.5" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.05s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .6 .3 1"/></path>
+      <path pathLength="1" d="M231 41V22.5L252.5 40.5V22" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.20s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .6 .3 1"/></path>
+      <path pathLength="1" d="M293 22.8H274Q269.5 22.8 269.5 27.3V35.5Q269.5 40 274 40H288.5Q293 40 293 35.5V34.5Q293 31.3 289.8 31.3H282" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.35s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .6 .3 1"/></path>
+      <path pathLength="1" d="M330.5 22.8H316Q311.5 22.8 311.5 27.3V35.5Q311.5 40 316 40H330.5M311.5 31.3H330.5" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.50s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .6 .3 1"/></path>
+      <path pathLength="1" d="M345.5 22.5L366.5 40.5M366.5 22.5L345.5 40.5" stroke-dasharray="1" stroke-dashoffset="1"><animate attributeName="stroke-dashoffset" from="1" to="0" begin="1.65s" dur="1s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .6 .3 1"/></path>
+    </g>
+    <g fill="none" stroke="#5fd3ff" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.05;.12;.42;.5;1" dur="7s" begin="3.2s" repeatCount="indefinite"/><path pathLength="1" d="M154.5 28.5V40H174.5L181.5 31.5L174.5 22.8H155.5" stroke-dasharray=".18 1.5" stroke-dashoffset=".18"><animate attributeName="stroke-dashoffset" values=".18;-1;-1" keyTimes="0;.4;1" dur="7s" begin="3.20s" repeatCount="indefinite"/></path><path pathLength="1" d="M214.5 22.8H198Q193.5 22.8 193.5 27.3V35.5Q193.5 40 198 40H214.5M193.5 31.3H214.5" stroke-dasharray=".18 1.5" stroke-dashoffset=".18"><animate attributeName="stroke-dashoffset" values=".18;-1;-1" keyTimes="0;.4;1" dur="7s" begin="3.32s" repeatCount="indefinite"/></path><path pathLength="1" d="M231 41V22.5L252.5 40.5V22" stroke-dasharray=".18 1.5" stroke-dashoffset=".18"><animate attributeName="stroke-dashoffset" values=".18;-1;-1" keyTimes="0;.4;1" dur="7s" begin="3.44s" repeatCount="indefinite"/></path><path pathLength="1" d="M293 22.8H274Q269.5 22.8 269.5 27.3V35.5Q269.5 40 274 40H288.5Q293 40 293 35.5V34.5Q293 31.3 289.8 31.3H282" stroke-dasharray=".18 1.5" stroke-dashoffset=".18"><animate attributeName="stroke-dashoffset" values=".18;-1;-1" keyTimes="0;.4;1" dur="7s" begin="3.56s" repeatCount="indefinite"/></path><path pathLength="1" d="M330.5 22.8H316Q311.5 22.8 311.5 27.3V35.5Q311.5 40 316 40H330.5M311.5 31.3H330.5" stroke-dasharray=".18 1.5" stroke-dashoffset=".18"><animate attributeName="stroke-dashoffset" values=".18;-1;-1" keyTimes="0;.4;1" dur="7s" begin="3.68s" repeatCount="indefinite"/></path><path pathLength="1" d="M345.5 22.5L366.5 40.5M366.5 22.5L345.5 40.5" stroke-dasharray=".18 1.5" stroke-dashoffset=".18"><animate attributeName="stroke-dashoffset" values=".18;-1;-1" keyTimes="0;.4;1" dur="7s" begin="3.80s" repeatCount="indefinite"/></path></g>
+  </g>
+</svg>
