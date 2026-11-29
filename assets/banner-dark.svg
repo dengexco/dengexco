@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f16"/><stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#41d1ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#41d1ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="x" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#41d1ff"/><stop offset="1" stop-color="#355787"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff0a" stroke-width="1"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow)">
+      <animate attributeName="opacity" values="0.7;1;0.7" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="72" y="150" font-size="88" font-weight="800" letter-spacing="-3" fill="#f9fafb">denge<tspan fill="url(#x)">X</tspan></text>
+    <text x="76" y="200" font-size="26" font-weight="600" fill="#f9fafb">İşinizi anlayan yazılım.</text>
+    <text x="76" y="234" font-size="19" fill="#94a3b8">Software that understands your business.</text>
+    <text x="76" y="282" font-size="15" font-weight="600" letter-spacing="2.4" fill="#41d1ff">CUSTOM SOFTWARE · INDUSTRIAL PLATFORMS · CRM · WEB · AI</text>
+    <text x="1128" y="282" font-size="14" text-anchor="end" fill="#94a3b8">Manisa CBÜ Teknokent · İzmir</text>
+  </g>
+</svg>
