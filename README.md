@@ -19,7 +19,7 @@ websites, for companies across Türkiye.
 > endüstriyel platformlar, CRM sistemleri ve kurumsal web siteleri geliştiriyoruz.
 
 <p align="center">
-  <a href="https://github.com/dengexco/dengex-hero"><img alt="dengeX Universe: her şey bir bağlantıyla başlar." src="assets/dengex-hero.svg" width="100%"></a>
+  <a href="https://github.com/dengexco/dengex-hero"><img alt="dengeX Universe: her şey bir bağlantıyla başlar." src="assets/dengex-universe.svg" width="100%"></a>
 </p>
 
 ## Open source
