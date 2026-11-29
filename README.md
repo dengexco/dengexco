@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dengex-banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/dengex-banner-light.svg">
-  <img alt="dengeX — İşinizi anlayan yazılım." src="assets/dengex-banner-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dengex-logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/dengex-logo-light.svg">
+  <img alt="dengeX" src="assets/dengex-logo-dark.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -18,12 +18,17 @@ websites, for companies across Türkiye.
 > **TR:** Manisa CBÜ Teknokent ve İzmir merkezli yazılım şirketiyiz. Özel yazılım, OSB'ler için
 > endüstriyel platformlar, CRM sistemleri ve kurumsal web siteleri geliştiriyoruz.
 
+<p align="center">
+  <a href="https://github.com/dengexco/dengex-hero"><img alt="dengeX Universe: her şey bir bağlantıyla başlar." src="assets/dengex-hero.svg" width="100%"></a>
+</p>
+
 ## Open source
 
 | Project | What it is | Stack |
 |---|---|---|
 | [**notchX**](https://github.com/dengexco/notchX) | Privacy-friendly Mac notch app: tasks, Pomodoro, themes and a free launcher. [Website](https://dengexco.github.io/notchX/) | Swift · SwiftUI |
 | [**dengeX Desk**](https://github.com/dengexco/dengex-desk) | Attended, self-hosted screen sharing for Windows and macOS over WebRTC. | Rust · Tauri · Go |
+| [**dengeX Hero**](https://github.com/dengexco/dengex-hero) | The animated signal-flow hero from dengex.com, as plain HTML, CSS and JavaScript. | HTML · CSS · JS |
 | [**Monte Carlo Studio**](https://github.com/dengexco/monte-carlo-studio) | Monte Carlo simulations with interactive charts and CSV/JSON export. | Go |
 
 ## Products
@@ -32,12 +37,6 @@ websites, for companies across Türkiye.
 - **IndustrialStatus** — OSB management system and edge dashboards
 - **Endüstriyel Arşiv** — B2B platform for industrial companies
 - **dengeX CRM** — sales, quotes and customer management
-
-## What we do
-
-**Software** — custom software, CRM, e-commerce, mobile UI/UX, AI-assisted lead finding<br>
-**Web** — corporate websites, WordPress, SEO and content, brand identity<br>
-**IT** — cyber security, cloud, network and physical infrastructure, IT service platform
 
 ## Stack
 
